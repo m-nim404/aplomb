@@ -10,5 +10,5 @@ window.APLOMB = Object.freeze({
   lienPaiement: "https://whop.com/checkout/plan_1f9VA6xp4Wo5O",
 
   // Adresse de contact affichée dans la FAQ et le pied de page
-  emailContact: ["mahamadounimaga9090", "gmail.com"].join("@") // découpée pour limiter les robots spammeurs
+  emailContact: ["nimsofficial7", "gmail.com"].join("@") // découpée pour limiter les robots spammeurs
 });
