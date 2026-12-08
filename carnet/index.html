@@ -130,10 +130,19 @@
   .rem .ok{font-size:.85rem;color:var(--gold2);margin-top:10px;min-height:1.2em}
   body{padding-bottom:env(safe-area-inset-bottom)}
   .pt-share{display:none;width:100%;justify-content:center;margin-top:14px;background:none;border:0;color:var(--gold2);font-family:var(--sans);font-size:.9rem;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+  .inapp{position:sticky;top:0;z-index:70;margin:0;padding:14px 18px;background:#2A2114;border-bottom:1px solid var(--gold);font-size:.9rem;display:flex;flex-direction:column;gap:10px}
+  .inapp b{color:var(--gold2)}
+  .inst{margin:10px 0 30px;padding:24px;border-radius:22px;border:1px solid var(--gold);background:radial-gradient(80% 90% at 100% 0%,rgba(201,168,106,.14),transparent 70%),var(--bg2)}
+  .inst h3{font-family:var(--serif);font-weight:500;font-size:1.45rem;margin:6px 0 6px}
+  .inst p{color:var(--muted);font-size:.92rem;margin-bottom:14px}
+  .inst ol{margin:0 0 18px 20px;display:grid;gap:8px;font-size:.95rem}
+  .inst b{color:var(--gold2)}
+  .toast .row{display:flex;gap:8px;margin-top:12px;flex-wrap:wrap}
 </style>
 </head>
 <body>
 
+<div class="inapp" id="inapp" hidden><p data-h="inapp"></p><button class="btn btn-sm" id="inappBtn" data-h="inapp_btn"></button></div>
 <!-- Écran d'accès -->
 <div class="gate" id="gate" hidden>
   <div class="gate-box">
@@ -174,6 +183,17 @@
     <div class="stat"><b id="sLeft">30</b><span data-t="s_left"></span></div>
   </div>
 
+  <div class="inst" id="inst" hidden>
+    <p class="eyebrow">★</p>
+    <h3 data-h="inst_h"></h3>
+    <p data-h="inst_p"></p>
+    <ol id="instSteps"></ol>
+    <div class="rem-row">
+      <button class="btn btn-sm" id="instGo" data-h="inst_go" hidden></button>
+      <button class="btn btn-ghost btn-sm" id="instLater" data-h="inst_later"></button>
+    </div>
+  </div>
+
   <div class="rem">
     <p class="eyebrow" data-x="rem_eyebrow"></p>
     <h3 data-x="rem_h"></h3>
@@ -191,6 +211,10 @@
     <button class="btn btn-ghost btn-sm" id="dl" data-t="dl"></button>
     <button class="btn btn-ghost btn-sm" id="install" data-t="install"></button>
     <button class="btn btn-ghost btn-sm" id="share" data-x="share"></button>
+    <button class="btn btn-ghost btn-sm" id="mycode" data-h="mycode"></button>
+    <button class="btn btn-ghost btn-sm" id="exp" data-h="exp"></button>
+    <button class="btn btn-ghost btn-sm" id="imp" data-h="imp"></button>
+    <input type="file" id="impFile" accept=".json,application/json" hidden>
   </div>
 
   <p class="care" data-t="care_app"></p>
@@ -224,7 +248,8 @@
 <div class="celebrate" id="celebrate"><div id="celebrateTxt"></div></div>
 
 <script src="../i18n.js" integrity="sha384-vdAcqzdb6VeQa9lRiERlLcNda5xawqxT9rYbcMDSVlBkZz2wG+DGNMEjeX3ZvvCd" crossorigin="anonymous"></script>
-<script src="content.js" integrity="sha384-qVdgSNRsv0HdKI6WRRXg9JMgKUQ7lqW6/x6sPePdd0t8M0SPT9wIbkCdxJDvWk3o" crossorigin="anonymous"></script>
-<script src="carnet.js" integrity="sha384-d7hGJSaOMl2atzBoqTn93Z/696iyqFWudolP0ahGbyYLvzaYloYbDJ+JN6Zm0CFM" crossorigin="anonymous"></script>
+<script src="content.js" integrity="sha384-6bmhhdUDzJLMUIjbR8+fBYynpxyRtZESS/aUgATHm/DWoukSH0OUBQJjQANxX97+" crossorigin="anonymous"></script>
+<script src="help.js" integrity="sha384-z7OtT3zn91pMNo7ysDtOiTxxQtqzePeJd7u6pilmcP1MK6fIZHfFACLs2wA/pntW" crossorigin="anonymous"></script>
+<script src="carnet.js" integrity="sha384-y+X5TnyGGa6aBZoKJ8x8TpWhrCLAnotQ1fBt4hMgYWv9inf9c+Ge/N/gXX2NT57w" crossorigin="anonymous"></script>
 </body>
 </html>

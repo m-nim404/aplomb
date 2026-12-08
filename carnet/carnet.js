@@ -9,11 +9,11 @@
 
   // Textes propres au carnet (le reste vient de i18n.js)
   const X = {
-    fr: { share: "Partager Aplomb", share_after: "Ce jour t’a aidé ? Partage Aplomb à quelqu’un", share_txt: "Je fais Aplomb, 5 minutes par jour pour reprendre confiance en soi. Fais le test gratuit :", copied: "Lien copié !", wk: "Semaine", day: "Jour", min: "minutes", rem_eyebrow: "Rappel", rem_h: "Ton rendez-vous quotidien", rem_p: "Choisis l’heure qui te convient : on ajoute un rappel dans l’agenda de ton téléphone pendant 30 jours.", rem_btn: "Ajouter à mon agenda", rem_ok: "Ouvre le fichier téléchargé pour ajouter le rappel à ton agenda.", rem_title: "Aplomb — ton exercice du jour (5 min)", rem_desc: "Ouvre ton carnet Aplomb : {url}", bad: "Ce code ne semble pas correct. Vérifie l’orthographe." },
-    en: { share: "Share Aplomb", share_after: "Did today help? Share Aplomb with someone", share_txt: "I’m doing Aplomb, 5 minutes a day to rebuild self-confidence. Take the free test:", copied: "Link copied!", wk: "Week", day: "Day", min: "minutes", rem_eyebrow: "Reminder", rem_h: "Your daily appointment", rem_p: "Pick the time that suits you: we’ll add a reminder to your phone’s calendar for 30 days.", rem_btn: "Add to my calendar", rem_ok: "Open the downloaded file to add the reminder to your calendar.", rem_title: "Aplomb — today’s exercise (5 min)", rem_desc: "Open your Aplomb journal: {url}", bad: "This code doesn’t seem right. Check the spelling." },
-    es: { share: "Compartir Aplomb", share_after: "¿Te ha ayudado hoy? Comparte Aplomb con alguien", share_txt: "Estoy haciendo Aplomb, 5 minutos al día para recuperar la confianza. Haz el test gratis:", copied: "¡Enlace copiado!", wk: "Semana", day: "Día", min: "minutos", rem_eyebrow: "Recordatorio", rem_h: "Tu cita diaria", rem_p: "Elige la hora que te venga bien: añadimos un recordatorio en el calendario de tu móvil durante 30 días.", rem_btn: "Añadir a mi calendario", rem_ok: "Abre el archivo descargado para añadir el recordatorio a tu calendario.", rem_title: "Aplomb — tu ejercicio del día (5 min)", rem_desc: "Abre tu cuaderno Aplomb: {url}", bad: "Este código no parece correcto. Revisa la ortografía." },
-    it: { share: "Condividi Aplomb", share_after: "Oggi ti è stato utile? Condividi Aplomb con qualcuno", share_txt: "Sto facendo Aplomb, 5 minuti al giorno per ritrovare la fiducia in sé. Fai il test gratuito:", copied: "Link copiato!", wk: "Settimana", day: "Giorno", min: "minuti", rem_eyebrow: "Promemoria", rem_h: "Il tuo appuntamento quotidiano", rem_p: "Scegli l’orario che preferisci: aggiungiamo un promemoria al calendario del telefono per 30 giorni.", rem_btn: "Aggiungi al mio calendario", rem_ok: "Apri il file scaricato per aggiungere il promemoria al calendario.", rem_title: "Aplomb — il tuo esercizio del giorno (5 min)", rem_desc: "Apri il tuo quaderno Aplomb: {url}", bad: "Questo codice non sembra corretto. Controlla l’ortografia." },
-    de: { share: "Aplomb teilen", share_after: "Hat dir der Tag geholfen? Teile Aplomb mit jemandem", share_txt: "Ich mache Aplomb — 5 Minuten am Tag für mehr Selbstvertrauen. Mach den kostenlosen Test:", copied: "Link kopiert!", wk: "Woche", day: "Tag", min: "Minuten", rem_eyebrow: "Erinnerung", rem_h: "Dein täglicher Termin", rem_p: "Wähle die passende Uhrzeit: Wir fügen 30 Tage lang eine Erinnerung in den Kalender deines Handys ein.", rem_btn: "Zu meinem Kalender hinzufügen", rem_ok: "Öffne die heruntergeladene Datei, um die Erinnerung zu deinem Kalender hinzuzufügen.", rem_title: "Aplomb — deine Übung des Tages (5 Min.)", rem_desc: "Öffne dein Aplomb-Tagebuch: {url}", bad: "Dieser Code scheint nicht zu stimmen. Prüfe die Schreibweise." }
+    fr: { trial_badge: "Essai gratuit · 3 jours", trial_h: "Ton essai est terminé.", trial_p: "Tu as fait les 3 premiers jours. Débloque les 30 jours d’Aplomb pour continuer ton chemin.", trial_btn: "Débloquer les 30 jours", trial_code: "J’ai déjà un code d’accès", trial_lock: "Ce jour fait partie du programme complet.", share: "Partager Aplomb", share_after: "Ce jour t’a aidé ? Partage Aplomb à quelqu’un", share_txt: "Je fais Aplomb, 5 minutes par jour pour reprendre confiance en soi. Fais le test gratuit :", copied: "Lien copié !", wk: "Semaine", day: "Jour", min: "minutes", rem_eyebrow: "Rappel", rem_h: "Ton rendez-vous quotidien", rem_p: "Choisis l’heure qui te convient : on ajoute un rappel dans l’agenda de ton téléphone pendant 30 jours.", rem_btn: "Ajouter à mon agenda", rem_ok: "Ouvre le fichier téléchargé pour ajouter le rappel à ton agenda.", rem_title: "Aplomb — ton exercice du jour (5 min)", rem_desc: "Ouvre ton carnet Aplomb : {url}", bad: "Ce code ne semble pas correct. Vérifie l’orthographe." },
+    en: { trial_badge: "Free trial · 3 days", trial_h: "Your trial is over.", trial_p: "You’ve done the first 3 days. Unlock all 30 days of Aplomb to keep going.", trial_btn: "Unlock all 30 days", trial_code: "I already have an access code", trial_lock: "This day is part of the full programme.", share: "Share Aplomb", share_after: "Did today help? Share Aplomb with someone", share_txt: "I’m doing Aplomb, 5 minutes a day to rebuild self-confidence. Take the free test:", copied: "Link copied!", wk: "Week", day: "Day", min: "minutes", rem_eyebrow: "Reminder", rem_h: "Your daily appointment", rem_p: "Pick the time that suits you: we’ll add a reminder to your phone’s calendar for 30 days.", rem_btn: "Add to my calendar", rem_ok: "Open the downloaded file to add the reminder to your calendar.", rem_title: "Aplomb — today’s exercise (5 min)", rem_desc: "Open your Aplomb journal: {url}", bad: "This code doesn’t seem right. Check the spelling." },
+    es: { trial_badge: "Prueba gratis · 3 días", trial_h: "Tu prueba ha terminado.", trial_p: "Has hecho los 3 primeros días. Desbloquea los 30 días de Aplomb para seguir tu camino.", trial_btn: "Desbloquear los 30 días", trial_code: "Ya tengo un código de acceso", trial_lock: "Este día forma parte del programa completo.", share: "Compartir Aplomb", share_after: "¿Te ha ayudado hoy? Comparte Aplomb con alguien", share_txt: "Estoy haciendo Aplomb, 5 minutos al día para recuperar la confianza. Haz el test gratis:", copied: "¡Enlace copiado!", wk: "Semana", day: "Día", min: "minutos", rem_eyebrow: "Recordatorio", rem_h: "Tu cita diaria", rem_p: "Elige la hora que te venga bien: añadimos un recordatorio en el calendario de tu móvil durante 30 días.", rem_btn: "Añadir a mi calendario", rem_ok: "Abre el archivo descargado para añadir el recordatorio a tu calendario.", rem_title: "Aplomb — tu ejercicio del día (5 min)", rem_desc: "Abre tu cuaderno Aplomb: {url}", bad: "Este código no parece correcto. Revisa la ortografía." },
+    it: { trial_badge: "Prova gratuita · 3 giorni", trial_h: "La tua prova è terminata.", trial_p: "Hai fatto i primi 3 giorni. Sblocca tutti i 30 giorni di Aplomb per continuare il tuo percorso.", trial_btn: "Sblocca i 30 giorni", trial_code: "Ho già un codice di accesso", trial_lock: "Questo giorno fa parte del programma completo.", share: "Condividi Aplomb", share_after: "Oggi ti è stato utile? Condividi Aplomb con qualcuno", share_txt: "Sto facendo Aplomb, 5 minuti al giorno per ritrovare la fiducia in sé. Fai il test gratuito:", copied: "Link copiato!", wk: "Settimana", day: "Giorno", min: "minuti", rem_eyebrow: "Promemoria", rem_h: "Il tuo appuntamento quotidiano", rem_p: "Scegli l’orario che preferisci: aggiungiamo un promemoria al calendario del telefono per 30 giorni.", rem_btn: "Aggiungi al mio calendario", rem_ok: "Apri il file scaricato per aggiungere il promemoria al calendario.", rem_title: "Aplomb — il tuo esercizio del giorno (5 min)", rem_desc: "Apri il tuo quaderno Aplomb: {url}", bad: "Questo codice non sembra corretto. Controlla l’ortografia." },
+    de: { trial_badge: "Gratis-Test · 3 Tage", trial_h: "Dein Test ist vorbei.", trial_p: "Du hast die ersten 3 Tage geschafft. Schalte alle 30 Tage von Aplomb frei, um weiterzumachen.", trial_btn: "Alle 30 Tage freischalten", trial_code: "Ich habe schon einen Zugangscode", trial_lock: "Dieser Tag gehört zum vollständigen Programm.", share: "Aplomb teilen", share_after: "Hat dir der Tag geholfen? Teile Aplomb mit jemandem", share_txt: "Ich mache Aplomb — 5 Minuten am Tag für mehr Selbstvertrauen. Mach den kostenlosen Test:", copied: "Link kopiert!", wk: "Woche", day: "Tag", min: "Minuten", rem_eyebrow: "Erinnerung", rem_h: "Dein täglicher Termin", rem_p: "Wähle die passende Uhrzeit: Wir fügen 30 Tage lang eine Erinnerung in den Kalender deines Handys ein.", rem_btn: "Zu meinem Kalender hinzufügen", rem_ok: "Öffne die heruntergeladene Datei, um die Erinnerung zu deinem Kalender hinzuzufügen.", rem_title: "Aplomb — deine Übung des Tages (5 Min.)", rem_desc: "Öffne dein Aplomb-Tagebuch: {url}", bad: "Dieser Code scheint nicht zu stimmen. Prüfe die Schreibweise." }
   };
 
   // ---- Stockage local ----
@@ -25,20 +25,20 @@
 
   // ---- Déchiffrement ----
   const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
-  async function unlock(code) {
-    const E = window.APLOMB_ENC;
+  async function unlock(code, E) {
     const base = await crypto.subtle.importKey("raw", new TextEncoder().encode(norm(code)), "PBKDF2", false, ["deriveKey"]);
     const key = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(E.s), iterations: 250000, hash: "SHA-256" }, base, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
     const plain = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(E.i) }, key, b64(E.c));
     return JSON.parse(new TextDecoder().decode(plain));
   }
 
-  let L = i18n.get(), T = I18N[L], XT = X[L], ALL = null, D = null, N = 30, CODE = "";
+  let L = i18n.get(), T = I18N[L], XT = X[L], H = APLOMB_HELP[L], ALL = null, D = null, N = 30, CODE = "", TRIAL = false;
+  const SALE = new URL("../index.html#test", location.href).href;
   let done = store.get("done", []), notes = store.get("notes", {}), dates = store.get("dates", {}), openDay = null, firstVisit = false;
 
   const weekOf = i => i <= 7 ? 0 : i <= 14 ? 1 : i <= 21 ? 2 : i <= 28 ? 3 : 4;
   const isDone = i => done.includes(i);
-  const unlocked = i => i === 1 || isDone(i - 1);
+  const unlocked = i => (!TRIAL || i <= D.length) && (i === 1 || isDone(i - 1));
   const current = () => { for (let i = 1; i <= N; i++) if (!isDone(i)) return i; return N; };
   const iso = d => d.getFullYear() + "-" + pad(d.getMonth() + 1) + "-" + pad(d.getDate());
   function streak() {
@@ -49,11 +49,13 @@
   }
 
   function setLang(l) {
-    L = l; T = I18N[L]; XT = X[L]; D = ALL ? ALL[L] : null;
+    L = l; T = I18N[L]; XT = X[L]; H = APLOMB_HELP[L]; D = ALL ? ALL[L] : null;
     document.documentElement.lang = L;
     document.title = T.app_title;
     document.querySelectorAll("[data-t]").forEach(el => { el.innerHTML = T[el.dataset.t]; });
     document.querySelectorAll("[data-x]").forEach(el => { el.textContent = XT[el.dataset.x]; });
+    document.querySelectorAll("[data-h]").forEach(el => { el.innerHTML = H[el.dataset.h]; });
+    if (typeof paintInstall === "function") paintInstall();
     $("code").placeholder = T.gate_ph;
     $("dNote").placeholder = T.ph_note;
   }
@@ -61,13 +63,14 @@
   // ---- Accès ----
   async function tryCode(code, silent) {
     try {
-      ALL = await unlock(code);
+      try { ALL = await unlock(code, window.APLOMB_ENC); TRIAL = false; }
+      catch (e1) { ALL = await unlock(code, window.APLOMB_ENC_TRIAL); TRIAL = true; }
       CODE = norm(code); store.set("code", CODE);
       if (location.hash) history.replaceState(null, "", location.pathname + location.search); // le code ne reste pas dans l’adresse
       D = ALL[L];
       $("gate").hidden = true; $("app").hidden = false;
       render();
-      if (firstVisit) toast(fmt(T.welcome, { code: CODE }) + `<br><button class="btn btn-sm" id="okT">${T.ok}</button>`, 0, () => { $("okT").onclick = () => $("toast").classList.remove("show"); });
+      if (firstVisit && !TRIAL) toast(fmt(T.welcome, { code: CODE }) + `<br><small>${H.lang_hint}</small><br><button class="btn btn-sm" id="okT">${T.ok}</button>`, 0, () => { $("okT").onclick = () => $("toast").classList.remove("show"); });
       return true;
     } catch (e) {
       if (!silent) $("err").textContent = XT.bad;
@@ -97,6 +100,13 @@
     $("ringTxt").textContent = n + "/" + N;
     $("sDone").textContent = n; $("sStreak").textContent = streak(); $("sLeft").textContent = N - n;
 
+    $("hi").textContent = TRIAL ? XT.trial_badge : $("hi").textContent;
+    if (TRIAL && (cur > D.length || (cur === D.length && isDone(cur)))) {
+      $("today").innerHTML = `<p class="eyebrow">${XT.trial_badge}</p><h2 style="margin-top:14px">${XT.trial_h}</h2><p class="meta">${XT.trial_p}</p>
+        <a class="btn" href="${SALE}">${XT.trial_btn}</a><button class="btn btn-ghost" id="haveCode" style="width:100%;margin-top:10px">${XT.trial_code}</button>`;
+      $("today").onclick = null; $("today").onkeydown = null;
+      $("haveCode").onclick = ev => { ev.stopPropagation(); $("app").hidden = true; $("gate").hidden = false; };
+    } else {
     const d = D[cur - 1];
     $("today").innerHTML = `
       <p class="eyebrow">${all ? T.finished_prog : T.today} · ${XT.wk} ${ROMAN[weekOf(cur)]} · ${W[weekOf(cur)]}</p>
@@ -107,6 +117,7 @@
     $("today").querySelector("h2").textContent = d.t;
     $("today").onclick = () => openSheet(cur);
     $("today").onkeydown = e => { if (e.key === "Enter") openSheet(cur); };
+    }
 
     let html = "";
     W.forEach((name, w) => {
@@ -122,7 +133,9 @@
     $("weeks").innerHTML = html;
     document.querySelectorAll(".tile").forEach(t => t.onclick = () => {
       const i = +t.dataset.d;
-      if (unlocked(i)) openSheet(i); else toast(fmt(T.locked, { n: i - 1 }), 2600);
+      if (unlocked(i)) openSheet(i);
+      else if (TRIAL && i > D.length) toast(`${XT.trial_lock}<br><a class="btn btn-sm" style="margin-top:12px" href="${SALE}">${XT.trial_btn}</a>`, 5000);
+      else toast(fmt(H.lock, { n: i - 1 }), 3200);
     });
   }
 
@@ -150,14 +163,14 @@
     const i = openDay, f = $("finish"), g = $("goNext");
     if (isDone(i)) { f.textContent = T.finished; f.classList.add("is-done"); }
     else { f.textContent = T.finish; f.classList.remove("is-done"); }
-    if (isDone(i) && i < N) { g.style.display = "flex"; g.textContent = fmt(T.go_next, { n: i + 1 }); } else g.style.display = "none";
+    if (isDone(i) && i < N) { g.style.display = "flex"; g.textContent = TRIAL && i >= D.length ? XT.trial_btn : fmt(T.go_next, { n: i + 1 }); } else g.style.display = "none";
     $("shareAfter").style.display = isDone(i) ? "flex" : "none";
   }
 
   $("close").onclick = closeSheet;
   $("prev").onclick = () => openDay > 1 && openSheet(openDay - 1);
   $("nxt").onclick = () => openDay < N && unlocked(openDay + 1) && openSheet(openDay + 1);
-  $("goNext").onclick = () => openSheet(openDay + 1);
+  $("goNext").onclick = () => { if (TRIAL && openDay >= D.length) location.href = SALE; else openSheet(openDay + 1); };
   addEventListener("keydown", e => { if (e.key === "Escape" && openDay) closeSheet(); });
 
   let tSave;
@@ -185,18 +198,17 @@
     const t1 = new Date(t0.getTime() + 10 * 60000);
     const loc = d => d.getFullYear() + pad(d.getMonth() + 1) + pad(d.getDate()) + "T" + pad(d.getHours()) + pad(d.getMinutes()) + "00";
     const now = new Date().toISOString().replace(/[-:]/g, "").slice(0, 15) + "Z";
-    const url = location.href.split("#")[0];
     const esc = s => s.replace(/\\/g, "\\\\").replace(/[,;]/g, m => "\\" + m);
     const ics = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Aplomb//Carnet//FR", "CALSCALE:GREGORIAN", "BEGIN:VEVENT",
       "UID:aplomb-" + Date.now() + "@aplomb", "DTSTAMP:" + now,
       "DTSTART:" + loc(t0), "DTEND:" + loc(t1),
-      "RRULE:FREQ=DAILY;COUNT=30", "SUMMARY:" + esc(XT.rem_title), "DESCRIPTION:" + esc(fmt(XT.rem_desc, { url })), "URL:" + url,
+      "RRULE:FREQ=DAILY;COUNT=30", "SUMMARY:" + esc(XT.rem_title), "DESCRIPTION:" + esc(H.rem_desc),
       "BEGIN:VALARM", "ACTION:DISPLAY", "DESCRIPTION:" + esc(XT.rem_title), "TRIGGER:PT0M", "END:VALARM",
       "END:VEVENT", "END:VCALENDAR"].join("\r\n");
     const a = document.createElement("a");
     a.href = URL.createObjectURL(new Blob([ics], { type: "text/calendar;charset=utf-8" }));
     a.download = "aplomb-rappel.ics"; document.body.appendChild(a); a.click(); a.remove();
-    $("remOk").textContent = XT.rem_ok;
+    $("remOk").textContent = H.rem_ok;
   };
 
   // ---- Effets ----
@@ -243,7 +255,68 @@
   $("share").onclick = () => shareSite();
   $("shareAfter").onclick = () => shareSite();
 
-  $("install").onclick = () => toast(/iphone|ipad|ipod/i.test(navigator.userAgent) ? T.inst_ios : T.inst_other, 6000);
+
+  // ---- Navigateur interne d'une appli (Instagram, Whop, Gmail…) ----
+  const UA = navigator.userAgent;
+  const IOS = /iphone|ipad|ipod/i.test(UA) || (/Macintosh/.test(UA) && navigator.maxTouchPoints > 1);
+  const INAPP = /FBAN|FBAV|Instagram|Line\/|Snapchat|TikTok|musical_ly|BytedanceWebview|GSA\/|Whop|; wv\)|WebView|Gmail/i.test(UA)
+    || (IOS && !/Safari\//.test(UA) && !navigator.standalone);
+  const STANDALONE = matchMedia("(display-mode: standalone)").matches || navigator.standalone === true;
+  const appLink = () => location.href.split("#")[0] + (CODE ? "#" + CODE : location.hash);
+  if (INAPP && !STANDALONE) $("inapp").hidden = false;
+  $("inappBtn").onclick = async () => {
+    try { await navigator.clipboard.writeText(appLink()); } catch (e) { prompt("", appLink()); }
+    $("inappBtn").textContent = H.copied; toast(H.inapp_ok, 5000);
+  };
+
+  // ---- Installation sur l'écran d'accueil ----
+  let deferred = null;
+  addEventListener("beforeinstallprompt", e => { e.preventDefault(); deferred = e; paintInstall(); });
+  addEventListener("appinstalled", () => { $("inst").hidden = true; });
+  function paintInstall() {
+    const later = store.get("instLater", 0);
+    $("inst").hidden = STANDALONE || INAPP || Date.now() - later < 2 * 864e5;
+    $("instSteps").innerHTML = (IOS ? H.inst_ios : H.inst_and).map(x => `<li>${x}</li>`).join("");
+    $("instGo").hidden = !deferred;
+  }
+  window.paintInstall = paintInstall;
+  paintInstall();
+  $("instGo").onclick = async () => { if (!deferred) return; deferred.prompt(); try { await deferred.userChoice; } catch (e) {} deferred = null; paintInstall(); };
+  $("instLater").onclick = () => { store.set("instLater", Date.now()); $("inst").hidden = true; };
+  $("install").onclick = () => { store.set("instLater", 0); paintInstall(); $("inst").hidden = false; $("inst").scrollIntoView({ behavior: "smooth", block: "center" }); };
+
+  // ---- Mon code ----
+  $("mycode").onclick = () => {
+    if (!CODE) return;
+    toast(fmt(H.mycode_t, { code: CODE }) + `<div class="row"><button class="btn btn-sm" id="cpCode">${H.copy}</button><button class="btn btn-ghost btn-sm" id="okT2">${T.ok}</button></div>`, 0, () => {
+      $("cpCode").onclick = async () => { try { await navigator.clipboard.writeText(CODE); $("cpCode").textContent = H.copied; } catch (e) {} };
+      $("okT2").onclick = () => $("toast").classList.remove("show");
+    });
+  };
+
+  // ---- Sauvegarde / restauration (changer d'appareil sans rien perdre) ----
+  $("exp").onclick = () => {
+    const data = { app: "aplomb", v: 1, saved: new Date().toISOString(), done, notes, dates };
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(new Blob([JSON.stringify(data)], { type: "application/json" }));
+    a.download = "aplomb-sauvegarde-" + iso(new Date()) + ".json"; document.body.appendChild(a); a.click(); a.remove();
+    toast(H.exp_ok, 5000);
+  };
+  $("imp").onclick = () => $("impFile").click();
+  $("impFile").onchange = async e => {
+    const f = e.target.files[0]; e.target.value = "";
+    if (!f) return;
+    try {
+      const d = JSON.parse(await f.text());
+      if (d.app !== "aplomb" || !Array.isArray(d.done)) throw 0;
+      done = d.done.filter(n => Number.isInteger(n) && n >= 1 && n <= N);
+      notes = {}; for (const k in (d.notes || {})) if (+k >= 1 && +k <= N) notes[+k] = String(d.notes[k]).slice(0, 20000);
+      dates = {}; for (const k in (d.dates || {})) if (+k >= 1 && +k <= N && /^\d{4}-\d\d-\d\d$/.test(d.dates[k])) dates[+k] = d.dates[k];
+      store.set("done", done); store.set("notes", notes); store.set("dates", dates);
+      if (D) render();
+      toast(H.imp_ok, 3000);
+    } catch (err) { toast(H.imp_bad, 3000); }
+  };
 
   // Hors connexion
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js").catch(() => {});

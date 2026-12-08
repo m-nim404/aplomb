@@ -1,6 +1,6 @@
 // Aplomb — fonctionnement hors connexion (réseau d'abord, puis copie locale)
-const CACHE = "aplomb-carnet-v1";
-const FILES = ["./", "./index.html", "./carnet.js", "./content.js", "./manifest.webmanifest", "./icon-192.png",
+const CACHE = "aplomb-carnet-v2";
+const FILES = ["./", "./index.html", "./carnet.js", "./help.js", "./content.js", "./manifest.webmanifest", "./icon-192.png",
   "../style.css", "../i18n.js", "../guard.js"];
 self.addEventListener("install", e => { e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())); });
 self.addEventListener("activate", e => {
