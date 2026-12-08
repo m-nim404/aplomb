@@ -1267,6 +1267,13 @@ window.I18N = {
  }
 };
 
+// ---------- Lien vers le test de personnalité ----------
+Object.assign(I18N.fr, { pt_eyebrow: "Gratuit · 2 minutes", pt_h2: "Si tu étais un animal, <em>lequel serais-tu&nbsp;?</em>", pt_p: "Découvre ta personnalité, ce qui freine ta confiance et ta mission de vie, à partir de tes goûts et de tes ambitions.", pt_btn: "Faire le test de personnalité" });
+Object.assign(I18N.en, { pt_eyebrow: "Free · 2 minutes", pt_h2: "If you were an animal, <em>which one would you be?</em>", pt_p: "Discover your personality, what holds your confidence back and your life mission, based on your tastes and ambitions.", pt_btn: "Take the personality test" });
+Object.assign(I18N.es, { pt_eyebrow: "Gratis · 2 minutos", pt_h2: "Si fueras un animal, <em>¿cuál serías?</em>", pt_p: "Descubre tu personalidad, lo que frena tu confianza y tu misión de vida, a partir de tus gustos y ambiciones.", pt_btn: "Hacer el test de personalidad" });
+Object.assign(I18N.it, { pt_eyebrow: "Gratis · 2 minuti", pt_h2: "Se fossi un animale, <em>quale saresti?</em>", pt_p: "Scopri la tua personalità, cosa frena la tua sicurezza e la tua missione di vita, partendo dai tuoi gusti e dalle tue ambizioni.", pt_btn: "Fai il test di personalità" });
+Object.assign(I18N.de, { pt_eyebrow: "Kostenlos · 2 Minuten", pt_h2: "Wenn du ein Tier wärst, <em>welches wärst du?</em>", pt_p: "Entdecke deine Persönlichkeit, was dein Selbstvertrauen bremst, und deine Lebensaufgabe — anhand deiner Vorlieben und Ziele.", pt_btn: "Zum Persönlichkeitstest" });
+
 // ---------- Outils ----------
 window.i18n = (function () {
   let mem = null;

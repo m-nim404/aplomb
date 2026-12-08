@@ -97,6 +97,9 @@
 
   render();
 
+  // Arrivée depuis le test de personnalité : ouvrir directement le questionnaire
+  if (location.hash === "#test") setTimeout(openQuiz, 400);
+
   // ---------- Animations ----------
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }), { threshold: .12 });
   document.querySelectorAll(".fade:not(.in)").forEach((el, i) => { el.style.transitionDelay = (i % 5) * 90 + "ms"; io.observe(el); });

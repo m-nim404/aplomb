@@ -177,6 +177,12 @@
   .qz-anim{animation:qzIn .5s var(--ease)}
   @keyframes qzIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
   @media (max-width:620px){.qz-box{padding:44px 22px 28px;border-radius:26px}}
+  .ptlink{padding-top:30px}
+  .ptbox{max-width:760px;margin:0 auto;text-align:center;padding:50px 34px;border-radius:30px;border:1px solid var(--line2);
+    background:radial-gradient(70% 80% at 50% 0%,rgba(201,168,106,.12),transparent 70%),var(--bg2)}
+  .ptbox h2{margin:14px auto 16px;max-width:14em}
+  .ptbox .ptp{color:var(--muted);max-width:32em;margin:0 auto 28px}
+  .ptan{font-size:2rem;letter-spacing:.25em;margin-bottom:14px}
 </style>
 </head>
 <body>
@@ -257,6 +263,16 @@
   <div class="feats" id="feats"></div>
 </section>
 
+<section class="sec wrap ptlink">
+  <div class="ptbox fade">
+    <div class="ptan" aria-hidden="true">🦁 🐬 🦉 🦅</div>
+    <p class="eyebrow" data-i="pt_eyebrow"></p>
+    <h2 data-i="pt_h2"></h2>
+    <p class="ptp" data-i="pt_p"></p>
+    <a class="btn btn-ghost" href="portrait.html" data-i="pt_btn"></a>
+  </div>
+</section>
+
 <section class="sec wrap" id="offre">
   <div class="offer fade">
     <p class="eyebrow" data-i="offer_eyebrow"></p>
@@ -303,7 +319,7 @@
 </div>
 
 <script src="config.js" integrity="sha384-PwDjPxUqSq8fLyEIMjpB+BJdtKRHA6JaPV1UotbXjJMqEGCFJKCArndug5lzLNCx" crossorigin="anonymous"></script>
-<script src="i18n.js" integrity="sha384-cr2ikq96psZh0Qb57n+5XsFxS1catr85jpH1pJlr0Ue8u5lWhgxD3iVfnSd+fiqp" crossorigin="anonymous"></script>
-<script src="app.js" integrity="sha384-DMMq9DQkJki6ch5S999qjhBpixG4DrMZGvmhI4SRDQDafKgA9Ppgz+StOF3uB6XN" crossorigin="anonymous"></script>
+<script src="i18n.js" integrity="sha384-vdAcqzdb6VeQa9lRiERlLcNda5xawqxT9rYbcMDSVlBkZz2wG+DGNMEjeX3ZvvCd" crossorigin="anonymous"></script>
+<script src="app.js" integrity="sha384-YaxyTRfgyXNKFOGXK3KT+tq1HEs2KZUP21Qm2q4eLWLJg8xZ/1YRfskb1I8TxiJ/" crossorigin="anonymous"></script>
 </body>
 </html>
