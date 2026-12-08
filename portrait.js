@@ -7,6 +7,9 @@
   const WEEK = { L: 0, D: 3, H: 2, F: 4 };           // semaine d'Aplomb la plus utile
   const ROMAN = ["I", "II", "III", "IV", "V"];
   const Q = { fr: ["« ", " »"], es: ["«", "»"], it: ["«", "»"], en: ["“", "”"], de: ["„", "“"] };
+  // Même verrou que la page d'accueil : seul le lien de paiement Whop officiel est accepté
+  const PAY_OK = "https://whop.com/checkout/plan_1f9VA6xp4Wo5O";
+  const PAY = window.APLOMB && window.APLOMB.lienPaiement === PAY_OK ? PAY_OK : null;
   const fmt = (s, v) => String(s).replace(/\{(\w+)\}/g, (m, k) => (k in v ? v[k] : m));
   const cap = s => s.charAt(0).toUpperCase() + s.slice(1);
 
@@ -131,7 +134,10 @@
 
       <div class="pt-card pt-cta">
         <p>${fmt(T.ui.week, { r: ROMAN[WEEK[top]], w: W[WEEK[top]] })}</p>
-        <a class="btn" href="index.html#test">${T.ui.cta}</a>
+        <label class="pt-confirm" id="ptCheck"><input type="checkbox"><span class="box"></span><span>${I18N[L].qz_confirm}</span></label>
+        <a class="btn off" id="ptPay" href="${PAY || "#"}" rel="noopener">${fmt(I18N[L].qz_pay, { prix: i18n.price(L) })}</a>
+        <p class="pt-small" style="margin-top:8px">${I18N[L].once || ""}</p>
+        <a class="pt-more" href="index.html">${T.ui.cta} →</a>
         <div class="pt-actions">
           <button class="btn btn-ghost btn-sm" id="ptPrint">${m.print}</button>
           <button class="btn btn-ghost btn-sm" id="ptShare">${T.ui.share}</button>
@@ -145,6 +151,17 @@
     box.querySelectorAll("[data-u]").forEach(el => { el.textContent = q[0] + words[el.dataset.u] + q[1]; });
     if (dream) $("ptDream").textContent = m.dream_line.replace("{dream}", dream);
 
+    let ok = false;
+    $("ptCheck").querySelector("input").onchange = e => {
+      ok = e.target.checked; $("ptCheck").classList.toggle("on", ok);
+      $("ptCheck").querySelector(".box").textContent = ok ? "✓" : "";
+      $("ptPay").classList.toggle("off", !ok || !PAY);
+    };
+    $("ptPay").onclick = e => {
+      if (ok && PAY) return;
+      e.preventDefault();
+      const c = $("ptCheck"); c.classList.remove("nudge"); void c.offsetWidth; c.classList.add("nudge");
+    };
     $("ptPrint").onclick = () => window.print();
     $("ptAgain").onclick = () => { ans = []; open = ["", "", "", ""]; step = -1; draw(); };
     $("ptShare").onclick = async () => {

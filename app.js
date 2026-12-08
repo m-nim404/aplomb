@@ -91,6 +91,11 @@
       $("qzCheck").querySelector(".box").textContent = checked ? "✓" : "";
       $("qzPay").classList.toggle("off", !checked || !PAY);
     };
+    $("qzPay").onclick = e => {
+      if (checked && PAY) return;
+      e.preventDefault();
+      const c = $("qzCheck"); c.classList.remove("nudge"); void c.offsetWidth; c.classList.add("nudge");
+    };
     $("qzLater").onclick = closeQuiz;
     $("qzBack").onclick = () => { step = N - 1; drawQuiz(); };
   }

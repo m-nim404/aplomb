@@ -172,7 +172,9 @@
   .qz-check span.txt{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.3;color:var(--ivory)}
   .qz-hint{font-size:.78rem;color:var(--dim);margin-bottom:20px}
   .qz .btn{width:100%}
-  .qz .btn.off{filter:grayscale(.7) brightness(.6);pointer-events:none;box-shadow:none}
+  .qz .btn.off{filter:grayscale(.7) brightness(.6);box-shadow:none;cursor:not-allowed}
+  .qz-check.nudge{animation:nudge .6s;border-color:var(--gold)!important;box-shadow:0 0 0 4px rgba(201,168,106,.25)}
+  @keyframes nudge{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
   .qz-later{display:block;margin:14px auto 0;background:none;border:0;color:var(--dim);font-family:var(--sans);font-size:.88rem;cursor:pointer}
   .qz-anim{animation:qzIn .5s var(--ease)}
   @keyframes qzIn{from{opacity:0;transform:translateX(16px)}to{opacity:1;transform:none}}
@@ -320,6 +322,6 @@
 
 <script src="config.js" integrity="sha384-PwDjPxUqSq8fLyEIMjpB+BJdtKRHA6JaPV1UotbXjJMqEGCFJKCArndug5lzLNCx" crossorigin="anonymous"></script>
 <script src="i18n.js" integrity="sha384-vdAcqzdb6VeQa9lRiERlLcNda5xawqxT9rYbcMDSVlBkZz2wG+DGNMEjeX3ZvvCd" crossorigin="anonymous"></script>
-<script src="app.js" integrity="sha384-YaxyTRfgyXNKFOGXK3KT+tq1HEs2KZUP21Qm2q4eLWLJg8xZ/1YRfskb1I8TxiJ/" crossorigin="anonymous"></script>
+<script src="app.js" integrity="sha384-9rrkbkLfHdlk14gxftbPaAW77nGOaDe4GiT01WKh0WZycZ4bndX58rVzyOGVZkLt" crossorigin="anonymous"></script>
 </body>
 </html>

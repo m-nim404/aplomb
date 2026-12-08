@@ -79,6 +79,15 @@
   .pt-cta .btn{margin:18px 0 6px}
   .pt-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:14px}
   .pt-actions .pt-back{margin:0;padding:0 8px}
+  .pt-confirm{display:flex;gap:12px;align-items:flex-start;text-align:left;max-width:30em;margin:22px auto 4px;padding:14px 16px;border:1px dashed var(--line2);border-radius:16px;cursor:pointer;font-family:var(--serif);font-style:italic;font-size:1.1rem}
+  .pt-confirm input{position:absolute;opacity:0}
+  .pt-confirm .box{flex:none;width:24px;height:24px;border-radius:7px;border:1px solid var(--gold);display:grid;place-items:center;color:#1A140B;font-style:normal;font-weight:700;margin-top:2px}
+  .pt-confirm.on{border-style:solid;border-color:var(--gold);background:rgba(201,168,106,.08)}
+  .pt-confirm.on .box{background:var(--gold)}
+  .pt-confirm.nudge{animation:nudge .6s;border-color:var(--gold);box-shadow:0 0 0 4px rgba(201,168,106,.25)}
+  @keyframes nudge{20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+  .btn.off{filter:grayscale(.7) brightness(.6);box-shadow:none;cursor:not-allowed}
+  .pt-more{display:inline-block;margin-top:14px;color:var(--gold2);font-size:.9rem}
   .pt-small{font-size:.8rem;color:var(--dim);margin-top:22px}
   footer{max-width:720px;margin:0 auto;padding:30px 20px 40px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px;font-size:.82rem;color:var(--dim)}
   footer nav{padding:0;display:flex;gap:22px}
@@ -119,7 +128,7 @@
 <script src="i18n.js" integrity="sha384-vdAcqzdb6VeQa9lRiERlLcNda5xawqxT9rYbcMDSVlBkZz2wG+DGNMEjeX3ZvvCd" crossorigin="anonymous"></script>
 <script src="portrait-data.js" integrity="sha384-vWWMkrNhVy8/2cFEvf2F80FprX7Z/RIdLicThcE/vYu5EGV6GPuv2t008FEp5IW3" crossorigin="anonymous"></script>
 <script src="portrait-mission.js" integrity="sha384-Fp1ILEPnp5doLxK4+Jn2wLn3prn8o7feG3uEiDU6FeaIayoSON7nEkpB1IXVXGDr" crossorigin="anonymous"></script>
-<script src="portrait.js" integrity="sha384-7Bq/uXvZ5eftqfIdXC2mhve53UuzKUz6Bv46HSaIsiwCUY5z+QLxe03+YokK7qNm" crossorigin="anonymous"></script>
+<script src="portrait.js" integrity="sha384-80rRQONSwCieCkC8fS/NoIeeuiBmS/S+WtP5v8TQbVfBh5FudUUoqBKespH0Vgcc" crossorigin="anonymous"></script>
 <script src="contact.js" integrity="sha384-R01f8ieLb/up3I893DwHdRPr2O0nPx0CXmHQcs5Y2z0KWItm4ApPPu6TVcaDZrST" crossorigin="anonymous"></script>
 </body>
 </html>
