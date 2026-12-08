@@ -1274,6 +1274,42 @@ Object.assign(I18N.es, { pt_eyebrow: "Gratis · 2 minutos", pt_h2: "Si fueras un
 Object.assign(I18N.it, { pt_eyebrow: "Gratis · 2 minuti", pt_h2: "Se fossi un animale, <em>quale saresti?</em>", pt_p: "Scopri la tua personalità, cosa frena la tua sicurezza e la tua missione di vita, partendo dai tuoi gusti e dalle tue ambizioni.", pt_btn: "Fai il test di personalità" });
 Object.assign(I18N.de, { pt_eyebrow: "Kostenlos · 2 Minuten", pt_h2: "Wenn du ein Tier wärst, <em>welches wärst du?</em>", pt_p: "Entdecke deine Persönlichkeit, was dein Selbstvertrauen bremst, und deine Lebensaufgabe — anhand deiner Vorlieben und Ziele.", pt_btn: "Zum Persönlichkeitstest" });
 
+// ---------- Procédure après l'achat (appli + code d'accès) ----------
+(function () {
+ const P = {
+  fr: { after: "<b>Après le paiement :</b> ① tu arrives dans ton espace Aplomb sur Whop (et tu reçois un e-mail de confirmation) · ② dans l’onglet « Content », tu trouves le lien de l’appli et ton <b>code d’accès</b> · ③ tu ouvres le lien sur ton téléphone et, si on te le demande, tu entres ton code dans le champ « Ton code ».",
+        li: ["Le programme guidé de 30 jours", "L’appli du carnet sur ton téléphone, avec rappel quotidien", "Ton code d’accès, livré juste après le paiement", "5 carnets PDF (FR, EN, ES, IT, DE) à imprimer", "Accès immédiat et à vie"],
+        q_access: ["Comment j’accède au programme après l’achat ?", "C’est simple, en 3 étapes : <b>1.</b> Juste après le paiement, tu arrives dans ton espace Aplomb sur Whop (tu reçois aussi un e-mail de confirmation pour y revenir). <b>2.</b> Dans l’onglet « Content », tu trouves le lien de l’appli et ton <b>code d’accès</b> (il commence par APLOMB-). <b>3.</b> Ouvre le lien sur ton téléphone dans Safari ou Chrome : l’appli s’ouvre directement. Si elle te demande ton code (par exemple quand tu l’ajoutes à ton écran d’accueil), tape-le dans le champ « Ton code » et touche « Entrer ». Tu as perdu ton code ? Reconnecte-toi sur whop.com avec ton e-mail : il est toujours dans « Content »."],
+        q_private: ["Mes réponses sont-elles privées ?", "Oui. Ton journal est enregistré uniquement sur ton téléphone : rien n’est envoyé sur Internet, même pas à nous. Tu peux le sauvegarder ou le télécharger quand tu veux depuis l’appli."] },
+  en: { after: "<b>After payment:</b> ① you land in your Aplomb space on Whop (and get a confirmation email) · ② in the “Content” tab you’ll find the app link and your <b>access code</b> · ③ open the link on your phone and, if asked, type your code into the “Your code” field.",
+        li: ["The guided 30-day programme", "The journal app on your phone, with a daily reminder", "Your access code, delivered right after payment", "5 printable PDF journals (FR, EN, ES, IT, DE)", "Instant, lifetime access"],
+        q_access: ["How do I access the programme after buying?", "It’s simple, in 3 steps: <b>1.</b> Right after payment, you land in your Aplomb space on Whop (you also get a confirmation email to come back anytime). <b>2.</b> In the “Content” tab you’ll find the app link and your <b>access code</b> (it starts with APLOMB-). <b>3.</b> Open the link on your phone in Safari or Chrome: the app opens straight away. If it asks for your code (for example when you add it to your home screen), type it into the “Your code” field and tap “Enter”. Lost your code? Log back into whop.com with your email: it’s always in “Content”."],
+        q_private: ["Are my answers private?", "Yes. Your journal is stored only on your phone: nothing is sent online, not even to us. You can back it up or download it anytime from the app."] },
+  es: { after: "<b>Después del pago:</b> ① llegas a tu espacio Aplomb en Whop (y recibes un e-mail de confirmación) · ② en la pestaña «Content» encuentras el enlace de la app y tu <b>código de acceso</b> · ③ abres el enlace en tu móvil y, si te lo pide, escribes tu código en el campo «Tu código».",
+        li: ["El programa guiado de 30 días", "La app del cuaderno en tu móvil, con recordatorio diario", "Tu código de acceso, entregado justo después del pago", "5 cuadernos PDF (FR, EN, ES, IT, DE) para imprimir", "Acceso inmediato y de por vida"],
+        q_access: ["¿Cómo accedo al programa después de comprar?", "Es sencillo, en 3 pasos: <b>1.</b> Justo después del pago llegas a tu espacio Aplomb en Whop (también recibes un e-mail de confirmación para volver cuando quieras). <b>2.</b> En la pestaña «Content» encuentras el enlace de la app y tu <b>código de acceso</b> (empieza por APLOMB-). <b>3.</b> Abre el enlace en tu móvil con Safari o Chrome: la app se abre directamente. Si te pide el código (por ejemplo al añadirla a tu pantalla de inicio), escríbelo en el campo «Tu código» y toca «Entrar». ¿Perdiste tu código? Vuelve a entrar en whop.com con tu e-mail: siempre está en «Content»."],
+        q_private: ["¿Mis respuestas son privadas?", "Sí. Tu diario se guarda solo en tu móvil: no se envía nada a Internet, ni siquiera a nosotros. Puedes guardarlo o descargarlo cuando quieras desde la app."] },
+  it: { after: "<b>Dopo il pagamento:</b> ① arrivi nel tuo spazio Aplomb su Whop (e ricevi un’e-mail di conferma) · ② nella scheda «Content» trovi il link dell’app e il tuo <b>codice di accesso</b> · ③ apri il link sul telefono e, se richiesto, inserisci il codice nel campo «Il tuo codice».",
+        li: ["Il programma guidato di 30 giorni", "L’app del quaderno sul telefono, con promemoria quotidiano", "Il tuo codice di accesso, consegnato subito dopo il pagamento", "5 quaderni PDF (FR, EN, ES, IT, DE) da stampare", "Accesso immediato e a vita"],
+        q_access: ["Come accedo al programma dopo l’acquisto?", "È semplice, in 3 passaggi: <b>1.</b> Subito dopo il pagamento arrivi nel tuo spazio Aplomb su Whop (ricevi anche un’e-mail di conferma per tornarci quando vuoi). <b>2.</b> Nella scheda «Content» trovi il link dell’app e il tuo <b>codice di accesso</b> (inizia con APLOMB-). <b>3.</b> Apri il link sul telefono con Safari o Chrome: l’app si apre subito. Se ti chiede il codice (ad esempio quando la aggiungi alla schermata Home), scrivilo nel campo «Il tuo codice» e tocca «Entra». Hai perso il codice? Accedi di nuovo a whop.com con la tua e-mail: è sempre in «Content»."],
+        q_private: ["Le mie risposte sono private?", "Sì. Il tuo diario è salvato solo sul tuo telefono: nulla viene inviato su Internet, nemmeno a noi. Puoi salvarlo o scaricarlo quando vuoi dall’app."] },
+  de: { after: "<b>Nach der Zahlung:</b> ① du landest in deinem Aplomb-Bereich auf Whop (und bekommst eine Bestätigungs-E-Mail) · ② im Tab „Content“ findest du den Link zur App und deinen <b>Zugangscode</b> · ③ öffne den Link auf deinem Handy und gib, falls verlangt, deinen Code in das Feld „Dein Code“ ein.",
+        li: ["Das begleitete 30-Tage-Programm", "Die Tagebuch-App auf deinem Handy, mit täglicher Erinnerung", "Dein Zugangscode, direkt nach der Zahlung", "5 PDF-Tagebücher zum Ausdrucken (FR, EN, ES, IT, DE)", "Sofortiger, lebenslanger Zugang"],
+        q_access: ["Wie komme ich nach dem Kauf an das Programm?", "Ganz einfach, in 3 Schritten: <b>1.</b> Direkt nach der Zahlung landest du in deinem Aplomb-Bereich auf Whop (du bekommst auch eine Bestätigungs-E-Mail, um jederzeit zurückzukehren). <b>2.</b> Im Tab „Content“ findest du den Link zur App und deinen <b>Zugangscode</b> (er beginnt mit APLOMB-). <b>3.</b> Öffne den Link auf deinem Handy in Safari oder Chrome: Die App öffnet sich direkt. Fragt sie nach deinem Code (z. B. wenn du sie zum Home-Bildschirm hinzufügst), tipp ihn in das Feld „Dein Code“ ein und tippe auf „Weiter“. Code verloren? Melde dich mit deiner E-Mail wieder auf whop.com an: Er steht immer unter „Content“."],
+        q_private: ["Sind meine Antworten privat?", "Ja. Dein Tagebuch wird nur auf deinem Handy gespeichert: Nichts wird ins Internet geschickt, nicht einmal an uns. Du kannst es jederzeit in der App sichern oder herunterladen."] }
+ };
+ I18N.de.gate_btn = "Weiter"; // « Eintreten » était une traduction maladroite
+ for (const l in P) {
+  const T = I18N[l]; if (!T) continue;
+  T.offer_after = P[l].after;
+  T.offer_li = P[l].li;
+  if (Array.isArray(T.faq)) {
+   if (T.faq[2]) T.faq[2] = P[l].q_access;
+   if (T.faq[3]) T.faq[3] = P[l].q_private;
+  }
+ }
+})();
+
 // ---------- Outils ----------
 window.i18n = (function () {
   let mem = null;
