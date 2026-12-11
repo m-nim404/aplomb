@@ -1310,6 +1310,14 @@ Object.assign(I18N.de, { pt_eyebrow: "Kostenlos · 2 Minuten", pt_h2: "Wenn du e
  }
 })();
 
+
+// ---------- Promotion (prix barré) ----------
+I18N.fr.promo_tag = "Offre de lancement";
+I18N.en.promo_tag = "Launch offer";
+I18N.es.promo_tag = "Oferta de lanzamiento";
+I18N.it.promo_tag = "Offerta di lancio";
+I18N.de.promo_tag = "Einführungsangebot";
+
 // ---------- Outils ----------
 window.i18n = (function () {
   let mem = null;
@@ -1321,7 +1329,13 @@ window.i18n = (function () {
     return I18N[n] ? n : "fr";
   }
   function set(l) { mem = l; try { localStorage.setItem("aplomb_lang", l); } catch (e) {} }
-  function price(l) { return new Intl.NumberFormat(LOC[l] || "fr-FR", { style: "currency", currency: "EUR" }).format(window.APLOMB.prix); }
+  function money(l, v) { return new Intl.NumberFormat(LOC[l] || "fr-FR", { style: "currency", currency: "EUR" }).format(v); }
+  function price(l) { return money(l, window.APLOMB.prix); }
+  // Ancien prix barré (null si aucune promotion)
+  function oldPrice(l) { const b = window.APLOMB.prixBarre; return b && b > window.APLOMB.prix ? money(l, b) : null; }
+  // Prix pour les boutons : « <s>31,20 €</s> 9,99 € » en promotion, sinon le prix seul
+  function priceHTML(l) { const o = oldPrice(l); return o ? `<s class="old-price">${o}</s> ${price(l)}` : price(l); }
+  function discount() { const b = window.APLOMB.prixBarre, p = window.APLOMB.prix; return b && b > p ? Math.round((1 - p / b) * 100) : 0; }
   function fmt(s, vars) { return String(s).replace(/\{(\w+)\}/g, (m, k) => (vars && k in vars) ? vars[k] : m); }
   // Construit le sélecteur de langue dans un <select>
   function select(el, onChange) {
@@ -1329,5 +1343,5 @@ window.i18n = (function () {
     el.innerHTML = I18N_LANGS.map(([c, n]) => `<option value="${c}"${c === cur ? " selected" : ""}>${n}</option>`).join("");
     el.addEventListener("change", () => { set(el.value); onChange(el.value); });
   }
-  return { get, set, price, fmt, select };
+  return { get, set, price, oldPrice, priceHTML, discount, fmt, select };
 })();

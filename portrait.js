@@ -135,7 +135,7 @@
       <div class="pt-card pt-cta">
         <p>${fmt(T.ui.week, { r: ROMAN[WEEK[top]], w: W[WEEK[top]] })}</p>
         <label class="pt-confirm" id="ptCheck"><input type="checkbox"><span class="box"></span><span>${I18N[L].qz_confirm}</span></label>
-        <a class="btn off" id="ptPay" href="${PAY || "#"}" rel="noopener">${fmt(I18N[L].qz_pay, { prix: i18n.price(L) })}</a>
+        <a class="btn off" id="ptPay" href="${PAY || "#"}" rel="noopener"><span>${fmt(I18N[L].qz_pay, { prix: i18n.priceHTML(L) })}</span></a>
         <p class="pt-small" style="margin-top:8px">${I18N[L].once || ""}</p>
         <a class="pt-more" href="index.html">${T.ui.cta} →</a>
         <div class="pt-actions">

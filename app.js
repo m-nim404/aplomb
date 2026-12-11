@@ -9,17 +9,21 @@
   const PAY = C.lienPaiement === PAY_OK ? PAY_OK : null;
   if (!PAY) console.error("Aplomb : lien de paiement non autorisé, paiement bloqué.");
   const ROMAN = ["I", "II", "III", "IV", "V"];
-  let L = i18n.get(), T = I18N[L], P = i18n.price(L);
-  const f = s => i18n.fmt(s, { prix: P });
+  let L = i18n.get(), T = I18N[L], P = i18n.priceHTML(L);
+  // Le texte est entouré d'un <span> pour qu'un bouton avec prix barré reste sur une seule ligne logique
+  const f = s => { const t = i18n.fmt(s, { prix: P }); return t.includes("old-price") ? `<span>${t}</span>` : t; };
 
   // ---------- Rendu de la page dans la langue choisie ----------
   function render() {
-    T = I18N[L]; P = i18n.price(L);
+    T = I18N[L]; P = i18n.priceHTML(L);
     document.documentElement.lang = L;
     document.title = T.meta_title;
     document.querySelector('meta[name="description"]').content = T.meta_desc;
     document.querySelectorAll("[data-i]").forEach(el => el.innerHTML = f(T[el.dataset.i]));
-    document.querySelectorAll("[data-prix]").forEach(el => el.textContent = P);
+    document.querySelectorAll("[data-prix]").forEach(el => {
+      const o = i18n.oldPrice(L);
+      el.innerHTML = o ? `<span class="promo-tag">${T.promo_tag} · −${i18n.discount()} %</span><s class="old-price">${o}</s><span class="new-price">${i18n.price(L)}</span>` : i18n.price(L);
+    });
     $("mockWeek").textContent = `${T.week} 1 · ${T.weeks[0]}`;
     $("mockDay").textContent = `${T.day} 03`;
     $("ticks").innerHTML = T.ticks.map(x => `<li>${x}</li>`).join("");
